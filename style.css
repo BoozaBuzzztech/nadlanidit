@@ -384,3 +384,12 @@ a.s{display:block;color:inherit;text-decoration:none;cursor:pointer}
 /* 2.12.2026: 5 tabs (ניהול נכסים added) */
 @media(max-width:480px){.tabs button,.tabs a,.tabs#tabs a{padding-inline:4px!important;font-size:12px!important}}
 @media(max-width:380px){.tabs button,.tabs a,.tabs#tabs a{padding-inline:3px!important;font-size:11px!important}}
+
+/* 6.12.2026: 6 tabs (אודותיי added) - two rows of 3 on mobile */
+@media(max-width:600px){
+  .tabs#tabs,.tabs{display:grid;grid-template-columns:repeat(3,1fr);border-radius:22px;row-gap:2px}
+  .tabs button,.tabs a,.tabs#tabs a{padding:8px 4px!important;font-size:13px!important;text-align:center}
+  .tabs .pill{bottom:auto}
+  .tabs#tabs,.tabs{box-sizing:border-box;width:100%;max-width:100%;min-width:0}
+  .tabs button,.tabs a{min-width:0;white-space:normal}
+}
